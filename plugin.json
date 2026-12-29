@@ -1,0 +1,47 @@
+{
+  "name": "Wallz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Wlzz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "WALLZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Tune"
+    },
+    {
+      "parameter": 5,
+      "label": "Decay"
+    },
+    {
+      "parameter": 2,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 8,
+      "label": "Mode"
+    },
+    {
+      "parameter": 4,
+      "label": "Damping"
+    },
+    {
+      "parameter": 3,
+      "label": "Drive"
+    }
+  ],
+  "file32": "VST/wallz-arm32.so",
+  "file64": "VST/wallz-arm64.so",
+  "description": "Sympathetic string resonator",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}

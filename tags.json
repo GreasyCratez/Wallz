@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wallz",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": [
+    "resonator",
+    "strings",
+    "ambient",
+    "drone",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "filter",
+    "stereo"
+  ],
+  "vst3": "Fx|Filter"
+}
